@@ -3,6 +3,7 @@ import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
+import { WHATSAPP_REGISTRATION_URL } from "@/lib/workshop-config";
 
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
@@ -13,5 +14,14 @@ describe("App routing", () => {
     const matches = router.matchRoutes("/");
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
+
+  it("keeps the approved WhatsApp destination on the home page registration flow", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/").at(-1)?.routeId).toBe("/");
+    expect(WHATSAPP_REGISTRATION_URL).toBe(
+      "https://wa.me/91747116310?text=Hi%2C%20I%20want%20you%20to%20register%20for%20the%20upcoming%20AI%20workshop.",
+    );
   });
 });
