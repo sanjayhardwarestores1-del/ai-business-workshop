@@ -374,32 +374,31 @@ function WorkshopPage() {
             className="absolute inset-0 -z-20 h-full w-full object-cover object-[60%_center]"
           />
           <div className="hero-veil absolute inset-0 -z-10" aria-hidden="true" />
-          <div className="mx-auto flex min-h-[700px] max-w-7xl items-center px-5 py-14 sm:min-h-[760px] sm:px-8 lg:min-h-[800px]">
+          <div className="mx-auto flex min-h-[620px] max-w-7xl items-center px-5 py-8 sm:min-h-[760px] sm:px-8 sm:py-14 lg:min-h-[800px]">
             <div className="reveal-up w-full max-w-[760px]">
-              <p className="mb-4 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-workshop-coral sm:text-xs">
+              <p className="mb-3 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-workshop-coral sm:mb-4 sm:text-xs">
                 <Sparkles className="size-3.5" aria-hidden="true" />
                 AN EXCLUSIVE HANDS-ON EXPERIENCE
               </p>
-              <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:text-xs">
+              <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:mb-5 sm:text-xs">
                 NOT EVERYONE WILL BE IN THE ROOM. WILL YOU?
               </p>
-              <h1 className="font-display text-5xl font-bold leading-[0.94] text-foreground sm:text-6xl lg:text-8xl">
+              <h1 className="font-display text-4xl font-bold leading-[0.94] text-foreground sm:text-6xl lg:text-8xl">
                 TURN IDEAS
                 <br />
                 INTO <span className="text-primary">BUSINESS.</span>
               </h1>
-              <p className="mt-6 font-display text-lg font-medium text-foreground sm:text-xl">
+              <p className="mt-4 font-display text-base font-medium text-foreground sm:mt-6 sm:text-xl">
                 Start Earning with AI. Launch Faster Than Ever.
               </p>
-              <p className="mt-3 max-w-xl text-sm leading-6 text-muted-foreground sm:text-base sm:leading-7">
-                Build a clothing brand, skincare brand or AI agency from scratch using AI tools.
-                Experience research, branding, design, website creation and marketing — live.
+              <p className="mt-2 max-w-xl text-sm leading-5 text-muted-foreground sm:mt-3 sm:text-base sm:leading-7">
+                Build a clothing brand, skincare brand or AI agency from scratch using AI for
+                research, branding, design, websites and marketing.
               </p>
 
-              <div className="mt-7 grid max-w-2xl grid-cols-2 gap-y-4 border-y border-border/80 py-4 sm:grid-cols-4 sm:gap-0 sm:py-5">
+              <div className="mt-5 grid max-w-2xl grid-cols-3 gap-y-3 border-y border-border/80 py-3 sm:mt-7 sm:grid-cols-4 sm:gap-0 sm:py-5">
                 {[
-                  { label: "DATE", value: "20 DECEMBER 2026" },
-                  { label: "DAY", value: "SUNDAY" },
+                  { label: "DATE · DAY", value: "20 DECEMBER 2026 · SUNDAY" },
                   { label: "TIME", value: "4:00 PM – 6:00 PM" },
                   { label: "LOCATION", value: "RAIPUR, CHHATTISGARH" },
                 ].map((item, index) => (
@@ -414,16 +413,16 @@ function WorkshopPage() {
                 ))}
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center gap-4">
-                <RegisterLink className="h-12 px-5 text-xs sm:h-14 sm:px-7 sm:text-sm" />
+              <div className="mt-4 flex flex-nowrap items-center gap-2.5 sm:mt-6 sm:flex-wrap sm:gap-4">
+                <RegisterLink className="h-11 px-3 text-[11px] sm:h-14 sm:px-7 sm:text-sm" />
                 <a
                   href="#experience"
-                  className="inline-flex min-h-11 items-center gap-2 text-xs font-semibold uppercase tracking-normal text-foreground transition-colors hover:text-primary"
+                  className="inline-flex min-h-10 items-center gap-1.5 whitespace-nowrap text-[10px] font-semibold uppercase tracking-normal text-foreground transition-colors hover:text-primary sm:min-h-11 sm:gap-2 sm:text-xs"
                 >
                   EXPLORE THE EXPERIENCE
                   <ArrowDown className="size-4" aria-hidden="true" />
                 </a>
-                <span className="text-xs font-medium text-muted-foreground">₹599 ONLY</span>
+                <span className="hidden text-xs font-medium text-muted-foreground sm:inline">₹599 ONLY</span>
               </div>
             </div>
           </div>

@@ -7,10 +7,10 @@ export const WORKSHOP_EVENT = {
   venue: "Okiro, Shankar Nagar, Raipur, Chhattisgarh, India",
   fee: 599,
   organizer: "Himanshu Dodani",
-  contactNumber: "+91 7471168310",
+  contactNumber: "+917471168310",
 } as const;
 
 export const WHATSAPP_MESSAGE = "Hi, I want you to register for the upcoming AI workshop.";
-export const WHATSAPP_REGISTRATION_URL = `https://wa.me/91747116310?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+export const WHATSAPP_REGISTRATION_URL = `https://wa.me/917471168310?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 export const MAPS_DIRECTIONS_URL =
   "https://www.google.com/maps/search/?api=1&query=Okiro%2C%20Shankar%20Nagar%2C%20Raipur%2C%20Chhattisgarh%2C%20India";
