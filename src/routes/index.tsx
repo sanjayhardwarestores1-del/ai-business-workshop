@@ -1,4 +1,4 @@
-import { useState, type LucideIcon } from "react";
+import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { QRCodeSVG } from "qrcode.react";
 import {
@@ -21,6 +21,7 @@ import {
   Search,
   Sparkles,
   X,
+  type LucideIcon,
 } from "lucide-react";
 
 import clothingImage from "@/assets/concept-clothing.jpg";
