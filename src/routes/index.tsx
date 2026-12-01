@@ -41,8 +41,7 @@ export const Route = createFileRoute("/")({
       { title: "AI Business Workshop — Session 03 | Raipur" },
       {
         name: "description",
-        content:
-          "Turn ideas into business at an exclusive, hands-on AI workshop in Raipur. Explore research, branding, websites and marketing for ₹599.",
+        content: `Turn ideas into business at an exclusive, hands-on AI workshop in Raipur. Explore research, branding, websites and marketing for ₹${WORKSHOP_EVENT.fee}.`,
       },
       {
         property: "og:title",
@@ -279,7 +278,7 @@ const faqs = [
   },
   {
     question: "What is the registration fee?",
-    answer: "₹599 per participant.",
+    answer: `₹${WORKSHOP_EVENT.fee} per participant.`,
   },
   {
     question: "Where will the workshop take place?",
@@ -422,7 +421,9 @@ function WorkshopPage() {
                   EXPLORE THE EXPERIENCE
                   <ArrowDown className="size-4" aria-hidden="true" />
                 </a>
-                <span className="hidden text-xs font-medium text-muted-foreground sm:inline">₹599 ONLY</span>
+                <span className="hidden text-xs font-medium text-muted-foreground sm:inline">
+                  ₹{WORKSHOP_EVENT.fee} ONLY
+                </span>
               </div>
             </div>
           </div>
@@ -769,7 +770,7 @@ function WorkshopPage() {
                     register.
                   </p>
                   <div className="mt-7 grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-4">
-                    <MiniDetail label="ENTRY FEE" value="₹599" />
+                    <MiniDetail label="ENTRY FEE" value={`₹${WORKSHOP_EVENT.fee}`} />
                     <MiniDetail label="DATE" value="20 DEC 2026" />
                     <MiniDetail label="TIME" value="4 PM – 6 PM" />
                     <MiniDetail label="VENUE" value="OKIRO, RAIPUR" />
@@ -898,7 +899,7 @@ function WorkshopPage() {
             <p className="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
               ENTRY FEE
             </p>
-            <p className="font-display text-base font-bold text-foreground">₹599</p>
+            <p className="font-display text-base font-bold text-foreground">₹{WORKSHOP_EVENT.fee}</p>
           </div>
           <RegisterLink label="REGISTER NOW" size="default" className="h-10 px-4 text-[11px]" />
         </div>

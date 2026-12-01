@@ -3,8 +3,8 @@ import { describe, expect, it } from "vitest";
 import { MAPS_DIRECTIONS_URL, WORKSHOP_EVENT } from "@/lib/workshop-config";
 
 describe("AI Business Workshop event details", () => {
-  it("keeps the registration fee at ₹599", () => {
-    expect(WORKSHOP_EVENT.fee).toBe(599);
+  it("keeps the registration fee at ₹799", () => {
+    expect(WORKSHOP_EVENT.fee).toBe(799);
   });
 
   it("keeps the event on Sunday, 20 December 2026 from 4 PM to 6 PM", () => {

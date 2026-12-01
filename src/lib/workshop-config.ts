@@ -5,7 +5,7 @@ export const WORKSHOP_EVENT = {
   time: "4:00 PM – 6:00 PM",
   timeShort: "4 PM – 6 PM",
   venue: "Okiro, Shankar Nagar, Raipur, Chhattisgarh, India",
-  fee: 599,
+  fee: 799,
   organizer: "Himanshu Dodani",
   contactNumber: "+917471168310",
 } as const;
