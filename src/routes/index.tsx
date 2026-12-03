@@ -49,8 +49,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:description",
-        content:
-          "Not everyone will be in the room. Build one AI-powered business concept live in Raipur on 20 December 2026.",
+        content: `Not everyone will be in the room. Build one AI-powered business concept live in Raipur on ${WORKSHOP_EVENT.date}.`,
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -728,6 +727,7 @@ function WorkshopPage() {
                 {WORKSHOP_EVENT.name}
               </p>
               <p className="mt-2 text-sm text-muted-foreground">Organised by {WORKSHOP_EVENT.organizer}</p>
+              <p className="mt-3 text-xs text-muted-foreground">{WORKSHOP_EVENT.coffeeNote}</p>
             </div>
             <div className="grid gap-px overflow-hidden rounded-md border border-border bg-border sm:grid-cols-2">
               <EventDetail icon={CalendarDays} label="DATE" value={WORKSHOP_EVENT.date} />
@@ -771,7 +771,7 @@ function WorkshopPage() {
                   </p>
                   <div className="mt-7 grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-4">
                     <MiniDetail label="ENTRY FEE" value={`₹${WORKSHOP_EVENT.fee}`} />
-                    <MiniDetail label="DATE" value="20 DEC 2026" />
+                    <MiniDetail label="DATE" value={WORKSHOP_EVENT.dateShort.toUpperCase()} />
                     <MiniDetail label="TIME" value="4 PM – 6 PM" />
                     <MiniDetail label="VENUE" value="OKIRO, RAIPUR" />
                   </div>

@@ -1,10 +1,11 @@
 export const WORKSHOP_EVENT = {
   name: "AI BUSINESS WORKSHOP — SESSION 03",
-  date: "Sunday, 20 December 2026",
-  dateShort: "20 December 2026",
+  date: "Monday, 21 December 2026",
+  dateShort: "21 December 2026",
   time: "4:00 PM – 6:00 PM",
   timeShort: "4 PM – 6 PM",
   venue: "Okiro, Shankar Nagar, Raipur, Chhattisgarh, India",
+  coffeeNote: "Coffee will be provided during the workshop.",
   fee: 799,
   organizer: "Himanshu Dodani",
   contactNumber: "+917471168310",
