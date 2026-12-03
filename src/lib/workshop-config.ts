@@ -2,6 +2,7 @@ export const WORKSHOP_EVENT = {
   name: "AI BUSINESS WORKSHOP — SESSION 03",
   date: "Monday, 21 December 2026",
   dateShort: "21 December 2026",
+  dateDay: "Monday",
   time: "4:00 PM – 6:00 PM",
   timeShort: "4 PM – 6 PM",
   venue: "Okiro, Shankar Nagar, Raipur, Chhattisgarh, India",

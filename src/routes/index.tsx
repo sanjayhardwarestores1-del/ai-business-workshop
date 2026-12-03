@@ -396,7 +396,10 @@ function WorkshopPage() {
 
               <div className="mt-5 grid max-w-2xl grid-cols-3 gap-y-3 border-y border-border/80 py-3 sm:mt-7 sm:grid-cols-4 sm:gap-0 sm:py-5">
                 {[
-                  { label: "DATE · DAY", value: "20 DECEMBER 2026 · SUNDAY" },
+                  {
+                    label: "DATE · DAY",
+                    value: `${WORKSHOP_EVENT.dateShort.toUpperCase()} · ${WORKSHOP_EVENT.dateDay.toUpperCase()}`,
+                  },
                   { label: "TIME", value: "4:00 PM – 6:00 PM" },
                   { label: "LOCATION", value: "RAIPUR, CHHATTISGARH" },
                 ].map((item, index) => (
