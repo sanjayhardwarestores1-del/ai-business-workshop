@@ -6,3 +6,4 @@
 - [x] Verify the updated fee in the mobile page and confirm preview diagnostics are clear.
 - [x] Update the event date to Monday, 21 December 2026 throughout shared details and page copy.
 - [x] Add the subtle coffee-provided note and verify both event facts.
+- [ ] Create and verify a self-contained plain HTML/CSS version in `html-version/`.

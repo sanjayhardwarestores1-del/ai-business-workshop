@@ -29,4 +29,4 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-Keep single-event facts and the canonical registration destination in a shared module so every page section, registration action, and test uses one source of truth.
+Keep single-event facts and the canonical registration destination in `src/lib/workshop-config.ts` as the React app's source of truth; mirror those exact values into the self-contained `html-version/` export because it has no runtime module.
